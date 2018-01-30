@@ -21,3 +21,4 @@ The images below depict the 5 issues each created in 3 milestones with being 15 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(96).png)
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(89).png)
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(90).png)
