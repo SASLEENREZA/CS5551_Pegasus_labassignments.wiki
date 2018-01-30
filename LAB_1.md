@@ -7,7 +7,8 @@ New activity name and layout name are given
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(81).png)
 
 After writing proper code in java class file and xml, the ouput is appeared as follows on the Nexus 5X e-device 
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/commit/31028951d1c2ad4fa1af39c63161ba465b0cdd7d)
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(102).png)
+
 ### 2) Create a GitHib account with name of the repository "CS5551_teamname_labassignments" 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(73).png)
  
