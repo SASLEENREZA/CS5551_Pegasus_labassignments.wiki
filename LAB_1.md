@@ -30,3 +30,5 @@ Iteration-2
 Iteration-3
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(93).png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(94).png)
+
+### 4) ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(98).png)
