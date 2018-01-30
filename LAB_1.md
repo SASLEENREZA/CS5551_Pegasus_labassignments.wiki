@@ -31,7 +31,8 @@ Iteration-3
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(93).png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(94).png)
 
-### 4) ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(98).png)
+### 4) Create a wiki page for the lab assignments. Then the screenshots of analytics graph are kept under documentation directory in the local and push it to remote GitHub.
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(98).png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(99).png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(100).png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(101).png)
