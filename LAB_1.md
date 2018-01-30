@@ -14,3 +14,5 @@ Push those directories to GitHub via desktop
 
 ### 3) The board of the ZenHub appears as follows
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(97).png)
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(95).png)
