@@ -2,7 +2,7 @@ Welcome to the LAB_1 of the team-4(2)!
 
 ### Partner Name : Prathyusha Nomula
 ### ID : 22
-### GitHub Wiki : 
+### GitHub Wiki : https://github.com/Prathyushanomula/CS5551_pegasus-4-2_labassignments/wiki
 
 
 ## 1) Create a new android project
