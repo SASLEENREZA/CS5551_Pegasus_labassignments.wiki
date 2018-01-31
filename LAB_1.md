@@ -1,4 +1,9 @@
-Welcome to the LAB_1 of the team!
+Welcome to the LAB_1 of the team-2!
+
+Partner Name : Prathyusha Nomula
+ID : 22
+GitHub Wiki 👍 
+
 
 ## 1) Create a new android project
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Screenshot%20(79).png)
