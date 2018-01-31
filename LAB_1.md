@@ -1,8 +1,8 @@
-Welcome to the LAB_1 of the team-2!
+Welcome to the LAB_1 of the team-4(2)!
 
-Partner Name : Prathyusha Nomula
-ID : 22
-GitHub Wiki 👍 
+### Partner Name : Prathyusha Nomula
+### ID : 22
+### GitHub Wiki : 
 
 
 ## 1) Create a new android project
