@@ -6,7 +6,7 @@ Welcome to LAB Assignment-2 of Team-4(2)
  and contribution= 50%
  and my contribution= 50%
 
-### This lab assignment deals with creating an user interface (UI) page and and providing an option for social login (facebook, google, Instagram etc). After successfully registering and logging in there are home, about and contact pages. About page contains information about the project and contact page contains the details of the project teammates. 
+### This lab assignment deals with creating an user interface (UI) page and providing an option for social login (facebook, google, Instagram etc). After successfully registering and logging in there are home, about and contact pages. About page contains information about the project and contact page contains the details of the project teammates. All the project is done in WebStorm.
 
 
 
