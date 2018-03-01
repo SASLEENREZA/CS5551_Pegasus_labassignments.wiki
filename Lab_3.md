@@ -5,9 +5,7 @@ The lab assignment deals with creating an android application of social login an
 2.	Home activity is created which displays the screen with Register button and sign in with google button.
 3.	An xml file is created for the home page 
 ### Configurations and API's
-	Firebase API is used to register the account in the app. For this we created a project in the Firebase and generated the Keys. Also the android application package name is mentioned.
-	Fire base gives JSON file to download and import that into local android project source folder.
-	When the user is Registered with his Email and password, a verification email will be sent to his email id. 
+Firebase API is used to register the account in the app. For this we created a project in the Firebase and generated the Keys. Also the android application package name is mentioned. Fire base gives JSON file to download and import that into local android project source folder. When the user is Registered with his Email and password, a verification email will be sent to his email id. 
 	Once the user is verified, he can login to the application with the registered EmailID & Password.
 	User can also login to application using Google Authentication 
 	For Google authentication, we took the dependencies and API's from Firebase. 
