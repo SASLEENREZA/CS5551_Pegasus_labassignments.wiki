@@ -13,3 +13,6 @@ Firebase API is used to register the account in the app. For this we created a p
 ### In Android Application
 Created another two Activities and xml for the Firebase login home screen and Twitter login home screen. Firebase real time storage is used to get the details in Firebase and shown in application. Gallery of android is used to upload an image from mobile and shown in the application. Watson machine learning API is used to show the language translation. 
 After logout, the screen will redirect to login page.
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/a.PNG)
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/b.PNG)
