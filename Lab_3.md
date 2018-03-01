@@ -1,5 +1,9 @@
 Welcome to the wiki of Lab-3!
 
+### Partner : Prathyusha Nomula
+### ID : 22
+### wiki : https://github.com/Prathyushanomula/Lab3/wiki
+
 The lab assignment deals with creating an android application of social login and using API services.
 1.	An android application is created
 2.	Home activity is created which displays the screen with Register button and sign in with google button.
