@@ -1,4 +1,4 @@
-Welcome to the wiki of Lab-3!
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/WhatsApp%20Image%202018-02-28%20at%2023.46.00.jpeg)Welcome to the wiki of Lab-3!
 
 The lab assignment deals with creating an android application of social login and using API services.
 1.	An android application is created
