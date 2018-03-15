@@ -9,6 +9,8 @@ In UClassify, text classifiers can be created and used. In Watson API, one can g
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/login%20page.PNG)
 
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/2nd.PNG)
+
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/2nd.PNG)
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/3rd.PNG)
