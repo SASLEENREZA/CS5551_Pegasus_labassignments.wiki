@@ -7,7 +7,7 @@ Welcome to the wiki of LAB assg-4!
 An ionic application is created using Noda JS terminal. A login and registration page is created. It is logged in using Firebase page that was previously created in ionic. After the registration process, two web services in this application are used. They are 1. UClassify 2. Watson API. 
 In UClassify, text classifiers can be created and used. In Watson API, one can get the contents in the images uploaded 
 
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/login%20page.PNG)
+![] (https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/login%20page.PNG)
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/2nd.PNG)
 
