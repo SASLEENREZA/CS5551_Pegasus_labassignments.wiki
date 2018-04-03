@@ -9,7 +9,6 @@ Wiki : https://github.com/Prathyushanomula/lab4/wiki
 Created an ionic application with login and registration page. In this the user need to register to use the application. The user give email and password as inputs and register the application. Now by giving the same email and password the user gets login into application.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/login%20page.PNG)
 
-
 After completion of login the user is directed to home page where mashup is deployed. We have used the clarify API as one of the web services where the user can take picture of the thing and upload it to server. After finishing the uploading on clicking the predict button we get the details of the thing which was uploaded as shown below.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/2nd.PNG)
 
