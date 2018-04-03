@@ -38,6 +38,9 @@ Registration: After providing proper email address the user can register app and
 
 Predict the image: Without uploading the image the user cannot get the details of the image. If he do so he gets information like upload the image first.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/007.png)
+
+PERFORMANCE
+To check the performance of the application we have add extinction of y slow in chrome. Now run the application in chrome and click on the extinction. Then we get performance results for each page as shown below. Login page performance grade is c.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/008.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/009.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/010.png)
