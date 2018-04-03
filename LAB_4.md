@@ -33,6 +33,7 @@ To check the performance of the application we have add extinction of y slow in 
 
 ### Contribution
 Sasleen Reza (35) - 50%
+
 Prathyusha (22) - 50%
 
 ### References
