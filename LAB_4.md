@@ -30,6 +30,13 @@ After completion of login the user is directed to home page where mashup is depl
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/003.jpg)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/004.jpg)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/006.jpg)
+
+### TEST CASES
+Login test case: If user gives correct email and password the user gets login into application, otherwise the user gets a message as wrong email or password.
+
+Registration: After providing proper email address the user can register app and can use old password or new password for registration.
+
+Predict the image: Without uploading the image the user cannot get the details of the image. If he do so he gets information like upload the image first.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/007.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/008.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/009.png)
