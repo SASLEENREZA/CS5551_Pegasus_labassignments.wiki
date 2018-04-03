@@ -10,15 +10,6 @@ Created an ionic application with login and registration page. In this the user 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/login%20page.PNG)
 
 After completion of login the user is directed to home page where mashup is deployed. We have used the clarify API as one of the web services where the user can take picture of the thing and upload it to server. After finishing the uploading on clicking the predict button we get the details of the thing which was uploaded as shown below.
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/2nd.PNG)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/3rd.PNG)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/4th.PNG)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/5th.PNG)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/WhatsApp%20Image%202018-03-14%20at%2022.38.54.jpeg)
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/002.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/003.jpg)
