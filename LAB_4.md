@@ -6,9 +6,6 @@ ID : 22
 
 Wiki : https://github.com/Prathyushanomula/lab4/wiki
 
-An ionic application is created using Noda JS terminal. A login and registration page is created. It is logged in using Firebase page that was previously created in ionic. After the registration process, two web services in this application are used. They are 1. UClassify 2. Watson API. 
-In UClassify, text classifiers can be created and used. In Watson API, one can get the contents in the images uploaded 
-
 Created an ionic application with login and registration page. In this the user need to register to use the application. The user give email and password as inputs and register the application. Now by giving the same email and password the user gets login into application.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/Documentation/login%20page.PNG)
 
@@ -39,7 +36,7 @@ Registration: After providing proper email address the user can register app and
 Predict the image: Without uploading the image the user cannot get the details of the image. If he do so he gets information like upload the image first.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/007.png)
 
-PERFORMANCE
+### PERFORMANCE
 To check the performance of the application we have add extinction of y slow in chrome. Now run the application in chrome and click on the extinction. Then we get performance results for each page as shown below. Login page performance grade is c.
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/008.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/009.png)
