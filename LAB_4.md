@@ -42,3 +42,6 @@ To check the performance of the application we have add extinction of y slow in 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/010.png)
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-4/DOCUMENTATION/011.png)
 
+http://yslow.org/
+https://market.ionicframework.com/plugins
+https://www.ibm.com/watson/services/natural-language-understanding/?S_PKG=&cm_mmc=Search_Google-_-Watson+Core_Watson+Core+-+Platform-_-WW_NA-_-sentiment+analysis+api_Exact_&cm_mmca1=000000OF&cm_mmca2=10000409&cm_mmca7=9023222&cm_mmca8=aud-382859943522:kwd-316511594040&cm_mmca9=c4c68f48-af08-4251-9d7f-2a4877dff731&cm_mmca10=209486827870&cm_mmca11=e&mkwid=c4c68f48-af08-4251-9d7f-2a4877dff731%7C444%7C126285&cvosrc=ppc.google.sentiment%20analysis%20api&cvo_campaign=000000OF&cvo_crid=209486827870&Matchtype=e
