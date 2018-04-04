@@ -11,12 +11,16 @@ A login and registration page is created
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(1).jpeg)
 
 The Summary of the Lab-5 is:
+
 1)Create REST services for CRUD operation in MongoDB for any service.
+
 2)Use this REST services and create Web Application which should have following features:
+
 (i)Page display the details according to selected use case.
+
 (ii)Provide options for update or delete data.
 
-I have used Youtube Data Api to display the corresponding youtube videos depending on the keyword or text searched by the user. These details will be stored, retrieved, updated and deleted in MLAB database
+Youtube Data Api is used to display the corresponding youtube videos depending on the keyword or text searched by the user. These details will be stored, retrieved, updated and deleted in MLAB database
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(4).jpeg)
 
