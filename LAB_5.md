@@ -10,6 +10,14 @@ A login and registration page is created for new and existing users.
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/login%20page.PNG)
 
+This is the home page after logging in
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/homepage.PNG)
+
+After searching for appropriate topic:
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/search_1.png)
+
 The Summary of the Lab-5 is:
 
 1)Create REST services for CRUD operation in MongoDB for any service.
@@ -22,14 +30,3 @@ The Summary of the Lab-5 is:
 
 Youtube Data Api is used to display the corresponding youtube videos depending on the keyword or text searched by the user. These details will be stored, retrieved, updated and deleted in MLAB database
 
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(4).jpeg)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(5).jpeg)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(3).jpeg)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(2).jpeg)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(6).jpeg)
-
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(7).jpeg)
