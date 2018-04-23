@@ -22,6 +22,10 @@ The details of the videos are inserted in the database
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/insert.PNG)
 
+The code in local is shown as below
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/local.PNG)
+
 The title and description of the video are updated.
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/update.PNG)
