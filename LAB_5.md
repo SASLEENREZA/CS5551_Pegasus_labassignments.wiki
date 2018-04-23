@@ -18,6 +18,25 @@ After searching for appropriate topic:
 
 ![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/search_1.png)
 
+The details of the videos are inserted in the database
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/insert.PNG)
+
+The title and description of the video are updated.
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/update.PNG)
+
+This is updated in the database
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/update_db.PNG)
+
+The video is deleted and so it is automatically deleted from Database as well
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/delete_1.PNG)
+
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/delete1_1.PNG)
+
+
 The Summary of the Lab-5 is:
 
 1)Create REST services for CRUD operation in MongoDB for any service.
