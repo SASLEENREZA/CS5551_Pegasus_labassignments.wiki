@@ -8,7 +8,7 @@ Wiki : https://github.com/Prathyushanomula/lab5/wiki
 
 A login and registration page is created for new and existing users.
 
-![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/6%20(1).jpeg)
+![](https://github.com/SASLEENREZA/CS5551_Pegasus_labassignments/blob/master/LAB-5/Documentation/login%20page.PNG)
 
 The Summary of the Lab-5 is:
 
